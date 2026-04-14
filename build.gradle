@@ -43,6 +43,10 @@ dependencies {
 
     // Vaadin
     implementation("com.vaadin:vaadin-core")
+    implementation('com.vaadin:vaadin-dev')
+    implementation("com.vaadin:vaadin-cdi")
+    // Source: https://mvnrepository.com/artifact/jakarta.platform/jakarta.jakartaee-api
+    compileOnly("jakarta.platform:jakarta.jakartaee-api:11.0.0")
     if (gradle.startParameter.taskNames.any { it in ['appRun', 'jettyStart', 'jettyRun'] }) {
         implementation("com.vaadin:vaadin-dev")
     }
