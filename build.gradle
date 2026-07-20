@@ -56,6 +56,9 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
     testImplementation("com.vaadin:vaadin-testbench-junit5:$vaadinVersion")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:1.10.2")
+
+    implementation 'com.vaadin:vaadin-cdi'
+    compileOnly 'jakarta.platform:jakarta.jakartaee-web-api:11.0.0'
 }
 tasks.test.configure {
     failOnNoDiscoveredTests = false
